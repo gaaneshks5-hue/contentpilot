@@ -12,14 +12,6 @@ generate YouTube titles, descriptions, tags, and full video scripts.
 - Create a complete YouTube script
 - Save the generated content as a text file
 
-## How to Run
-1. Install Python
-2. Open terminal in the project folder
-3. Run this command:
-
-```bash
-python content_generator.py
-```
 
 ## Example Input
 - Topic: Python for beginners
